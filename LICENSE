@@ -1,0 +1,48 @@
+ZERO Sievert Co-op — License
+Copyright (c) 2026 SilllyLizard. All rights reserved.
+
+This license covers the co-op mod itself: its source code, its compiled
+binaries (including zsc_net.dll and zsc_apply.exe), the binary patch it
+distributes, its user-interface files, and its documentation ("the Mod").
+
+ZERO SIEVERT is the property of its developer and publisher. The Mod is an
+unofficial modification. Nothing here grants you any rights to the game, and
+the Mod's releases contain no game content: the patch is applied to a copy of
+the game you already own on your own machine.
+
+
+WHAT YOU MAY DO
+
+1. Download, install and use the Mod, free of charge, to play ZERO SIEVERT.
+2. Use it with as many friends as you like, on as many of your own machines
+   as you like.
+3. Modify your own copy privately, for your own use.
+
+
+WHAT YOU MAY NOT DO WITHOUT WRITTEN PERMISSION
+
+4. Redistribute, republish, mirror, or re-host the Mod or any part of it.
+   This includes uploading it to the Steam Workshop, mod sites, file hosts,
+   or any other distribution platform, in original or modified form.
+5. Sell it, charge for access to it, put it behind a paywall or subscription,
+   or bundle it with anything sold or monetised.
+6. Publish a derivative work based on it, including ports, forks, or
+   reimplementations that reuse its code.
+7. Remove, obscure, or alter the attribution it displays (the mod name and
+   version shown in the game's main menu) or any copyright notice.
+
+To ask permission, open an issue on this repository.
+
+
+NO WARRANTY
+
+8. The Mod is provided "as is", without warranty of any kind, express or
+   implied. It modifies files belonging to a game you own; you use it at your
+   own risk. To the fullest extent permitted by law, the author is not liable
+   for any damages arising from its use, including lost save data or damaged
+   game installations. The installer makes backups, but you are responsible
+   for your own.
+
+9. The Mod is unofficial and is not endorsed by, affiliated with, or
+   supported by the developer or publisher of ZERO SIEVERT. Do not contact
+   them for support with it.
