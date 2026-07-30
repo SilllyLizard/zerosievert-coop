@@ -1,0 +1,33 @@
+# Decompiled game code — regenerable from data.win, never redistribute
+Decompiled/
+
+# Third-party tools (UndertaleModTool, etc.) — installed locally, not vendored.
+# Anchored to repo root so they don't also match Mod/Source/tools/ (case-insensitive FS).
+/Tools/
+/Softwares/
+
+# Build artifacts and test deployments
+TestBuilds/
+Mod/Build/
+
+# IDE and editor state
+.vs/
+.vscode/
+*.user
+*.suo
+bin/
+obj/
+
+# OS noise
+Thumbs.db
+Desktop.ini
+
+# Claude Code local session state (keep shared settings, ignore machine-local files)
+.claude/*.lock
+.claude/settings.local.json
+
+# Generated build artifacts of the C#/native tools (machine-specific reference lists)
+Mod/Source/tools/zsdump/refs.rsp
+Mod/Source/tools/zsinject/refs.rsp
+Mod/Source/tools/**/bin/
+Mod/Source/tools/**/obj/

@@ -6,9 +6,16 @@ binaries (including zsc_net.dll and zsc_apply.exe), the binary patch it
 distributes, its user-interface files, and its documentation ("the Mod").
 
 ZERO SIEVERT is the property of its developer and publisher. The Mod is an
-unofficial modification. Nothing here grants you any rights to the game, and
-the Mod's releases contain no game content: the patch is applied to a copy of
-the game you already own on your own machine.
+unofficial modification, and nothing here grants you any rights to the game.
+
+The Mod's binary patch contains no game content: it is a difference file,
+applied to a copy of the game you already own, on your own machine.
+
+The Mod does ship a small number of interface (.ui) files that are modified
+copies of the game's own files, because the Mod works by replacing them. Those
+remain the property of the game's developer; they are included only so the Mod
+can install itself, the installer backs up the originals, and uninstalling
+restores them.
 
 
 WHAT YOU MAY DO

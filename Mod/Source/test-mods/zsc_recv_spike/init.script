@@ -1,0 +1,54 @@
+-- ZSC recv-path spike (TEMPORARY, Phase 0) — on-screen results version.
+-- Proves a Catspeak mod can: (1) reach the GML interface escape hatch,
+-- (2) load a native DLL via external_define, (3) receive UDP via a native poll.
+-- Reports via ShowMessage (visible on screen) AND a log file. Uses QE's exact
+-- bare-assignment style (no let-bound closures). UDP is loopback-only.
+
+-- Proof-of-life FIRST, before anything that could fail — so "no popup at all"
+-- unambiguously means init never ran.
+ShowMessage("ZSC spike: init reached")
+
+-- Bootstrap the GML interface exactly as the installed Questline Enabler mod does.
+saved_ctx = StructGet(-5, "__Mods_Context_Current")
+StructSet(-5, "__Mods_Context_Current", {"scripts" : -5})
+StructSet(-5, "is_vec3", 0)
+StructSet(-5, "is_vec4", 0)
+gml = ScriptGet("__katspeak_get_gml_interface")()
+StructSet(-5, "__Mods_Context_Current", saved_ctx)
+
+zsc_log = func(_s) {
+    f = gml.file_text_open_append("zsc_spike_log.txt")
+    gml.file_text_write_string(f, _s)
+    gml.file_text_writeln(f)
+    gml.file_text_close(f)
+}
+
+report = "interface=" + String(gml != undefined)
+zsc_log("start " + report)
+
+DLL = "C:/Users/<your-windows-user>/AppData/Local/ZERO_Sievert/zsc_recv_spike.dll"
+if (gml.file_exists(DLL)) {
+    -- external_define(dll, name, calltype=dll_cdecl(0), restype=ty_real(0), argc, argtypes...)
+    h_self = gml.external_define(DLL, "zsc_selftest", 0, 0, 2, 0, 0)
+    selftest = gml.external_call(h_self, 51515, 424242)
+    zsc_log("selftest=" + String(selftest))
+
+    h_listen = gml.external_define(DLL, "zsc_listen", 0, 0, 1, 0)
+    h_send = gml.external_define(DLL, "zsc_send", 0, 0, 2, 0, 0)
+    h_poll = gml.external_define(DLL, "zsc_poll", 0, 0, 0)
+    gml.external_call(h_listen, 51516)
+    gml.external_call(h_send, 51516, 777777)
+    polled = -1000000
+    tries = 0
+    while (tries < 1000 and polled == -1000000) {
+        polled = gml.external_call(h_poll)
+        tries += 1
+    }
+    zsc_log("polled=" + String(polled) + " tries=" + String(tries))
+    report = "selftest=" + String(selftest) + " (want 424242); polled=" + String(polled) + " (want 777777)"
+} else {
+    report = "DLL MISSING at " + DLL
+    zsc_log(report)
+}
+zsc_log("RESULT " + report)
+ShowMessage("ZSC spike RESULT: " + report)
