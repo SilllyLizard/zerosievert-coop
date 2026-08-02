@@ -23,7 +23,7 @@ animations and sounds, enemy grenades, and stalker raider squads that hunt each 
   your session. Don't host for people you don't know.
 
 ## Notes
-- Releases contain the mod's own code and a binary *patch* that rebuilds the modified
+- Releases contain the mod's own binaries and a binary *patch* that rebuilds the modified
   data.win from a vanilla copy. The patch itself carries no game content.
 - A few interface (`.ui`) files ship as modified copies of the game's own, because the
   mod installs by replacing them. Those remain the property of the game's developer;
@@ -37,9 +37,6 @@ The mod is free to download and play, for any number of players. It may not be
 redistributed, re-uploaded (including to the Steam Workshop), sold, bundled with
 anything monetised, or stripped of credit, and derivative works are not permitted.
 Requests for anything the licence does not cover can be raised as an issue.
-
-Source is published for reading, not for reuse: the repository contains the components
-written for this mod, and omits the parts that embed ZERO SIEVERT's own code.
 
 This is an unofficial mod, not endorsed by or affiliated with the developer of
 ZERO SIEVERT, who cannot provide support for it.
