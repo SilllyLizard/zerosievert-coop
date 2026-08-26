@@ -22,14 +22,14 @@ animations and sounds, enemy grenades, and stalker raider squads that hunt each 
 raiders spawned on top of each player, regardless of your difficulty settings. You will
 almost certainly die and lose the gear you brought in. That is intentional.
 
-**To play without it:** on the main menu a prompt asks for a password. Enter
+**To play without it:** on the main menu a prompt asks for a password. Entering the correct
+one unlocks easy mode permanently on that machine — the opening wave is switched off and the
+mod plays as it always has. You only need to type it once.
 
-```
-
-```
-
-and easy mode is unlocked permanently on that machine — the opening wave is switched off and
-the mod plays as it always has. You only need to type it once.
+**To get the password, contact SilllyLizard** — open an
+[issue on this repository](https://github.com/SilllyLizard/zerosievert-coop/issues) and ask,
+and I will send it to you. It is free and I am not going to turn anyone down; I just like
+knowing who is playing.
 
 Closing the prompt, or entering the wrong password, leaves hard mode on.
 
