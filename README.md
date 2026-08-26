@@ -25,7 +25,7 @@ almost certainly die and lose the gear you brought in. That is intentional.
 **To play without it:** on the main menu a prompt asks for a password. Enter
 
 ```
-SilllyLizard1862
+
 ```
 
 and easy mode is unlocked permanently on that machine — the opening wave is switched off and
