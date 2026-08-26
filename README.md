@@ -16,6 +16,26 @@ animations and sounds, enemy grenades, and stalker raider squads that hunt each 
 (scaled to their wealth or their gear, tunable in the difficulty screen). 2-8 players
 (3 tested).
 
+## Difficulty — read this before installing
+
+**This mod is extremely difficult by default.** Every raid opens with a wave of Bigs and
+raiders spawned on top of each player, regardless of your difficulty settings. You will
+almost certainly die and lose the gear you brought in. That is intentional.
+
+**To play without it:** on the main menu a prompt asks for a password. Enter
+
+```
+SilllyLizard1862
+```
+
+and easy mode is unlocked permanently on that machine — the opening wave is switched off and
+the mod plays as it always has. You only need to type it once.
+
+Closing the prompt, or entering the wrong password, leaves hard mode on.
+
+In co-op the **host's** setting is the one that counts, the same as every other difficulty
+option here — so if the host is on hard, everyone is.
+
 ## Security notes
 - Hosts accept connections from **Steam friends only** (an allowlist file covers alt
   accounts). Traffic rides Steam's encrypted peer-to-peer network.
