@@ -26,10 +26,9 @@ almost certainly die and lose the gear you brought in. That is intentional.
 one unlocks easy mode permanently on that machine — the opening wave is switched off and the
 mod plays as it always has. You only need to type it once.
 
-**To get the password, contact SilllyLizard** — open an
-[issue on this repository](https://github.com/SilllyLizard/zerosievert-coop/issues) and ask,
-and I will send it to you. It is free and I am not going to turn anyone down; I just like
-knowing who is playing.
+**To get the password, contact SilllyLizard** — message me on Discord at **SilllyLizard**
+(same name on Steam, either works) and ask, and I will send it to you. It is free and I am
+not going to turn anyone down; I just like knowing who is playing.
 
 Closing the prompt, or entering the wrong password, leaves hard mode on.
 
